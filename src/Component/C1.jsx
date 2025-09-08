@@ -10,7 +10,7 @@ const c1 = () => {
         {a}
         <button className='bg-red-600 h-12 w-12 rounded-full' onClick={handeldec}>-</button>
       </div>
-      <input type='number' placeholder='ente a number' className='h-10px w-20px rounded-2xl border-2'></input>
+      <input type='number' placeholder='enter a number' className='h-10 w-20 rounded-2xl border-2' onChange={(e)=>seta(Number(e.target.value))}></input>
     </div>
   )
 }

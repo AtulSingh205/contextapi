@@ -11,7 +11,7 @@ const counter = (prop) => {
     ]
   return (
     <div>
-      <Coutercontext.Provider value={{a,seta}}>
+      <Coutercontext.Provider value={{a,seta,handelinc,handeldec}}>
         {prop.children}
       </Coutercontext.Provider>
     </div>
